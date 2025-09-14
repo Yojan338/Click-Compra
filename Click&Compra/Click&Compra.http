@@ -1,0 +1,6 @@
+@Click_Compra_HostAddress = http://localhost:5171
+
+GET {{Click_Compra_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

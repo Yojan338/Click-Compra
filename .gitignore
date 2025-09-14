@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build outputs
+bin/
+obj/
+
+# Node modules
+FrontendReactClick_Compra/node_modules/
+
+# React build
+FrontendReactClick_Compra/build/
+FrontendReactClick_Compra/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+*.env

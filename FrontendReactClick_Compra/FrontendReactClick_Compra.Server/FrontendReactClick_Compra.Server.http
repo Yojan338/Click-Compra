@@ -1,0 +1,6 @@
+@FrontendReactClick_Compra.Server_HostAddress = http://localhost:5283
+
+GET {{FrontendReactClick_Compra.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
